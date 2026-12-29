@@ -36,7 +36,7 @@ jobs:
       - name: Audit Node.js dependencies
         run: npm audit
       - name: Install Ruby and locked dependencies
-        uses: ruby/setup-ruby@651ff0d62c5c79bed6d53ec518387aae20e72c1a # v1.329.0
+        uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e # v1.351.0
         with:
           ruby-version: "4.0.7"
           bundler-cache: true
